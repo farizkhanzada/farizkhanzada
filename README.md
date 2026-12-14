@@ -4,7 +4,7 @@
 Karachi, Pakistan · open to the UAE and to remote work · [LinkedIn](https://www.linkedin.com/in/fariz-khanzada)
 
 I build custom Frappe apps, integrations and business workflows on ERPNext, and take them from
-requirement to production. I have almost 3 years of experience with clients in Germany, the UAE and Pakistan.
+requirement to production. I have 3 years of experience with clients in Germany, the UAE and Pakistan.
 Most of my code lives in private client and company repositories, so this page shows what I have built.
 
 ## What I have built
