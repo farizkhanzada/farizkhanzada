@@ -11,7 +11,7 @@ Most of my code lives in private client and company repositories, so this page s
 
 | Project | What it does | Stack |
 |---|---|---|
-| **Blanket Order Contracts** | Turns the standard Blanket Order into a sales framework contract. It reserves stock for approved contracts, routes the unreserved quantity into Material Requests and Purchase Orders, validates call-offs and handles amend, complete, release and archive. | Frappe v16, Python, JS |
+| **Blanket Order Contracts** | Turns the standard Blanket Order into a sales framework contract. It reserves stock for approved contracts, routes the unreserved quantity into Material Requests and Purchase Orders, validates call-offs and handles amend, complete, release and archive. Runs on Frappe Cloud. | Frappe v16, Python, JS |
 | **Mailcow ↔ ERPNext Calendar** | CalDAV sync of ERPNext Events with attendees, recurring events, team schedules, free-slot availability and appointment booking. | Python, CalDAV, Frappe |
 | **Monthly Implementation Summary** | Timesheet approval with billable hours, and invoicing that submits the Delivery Note and blocks duplicate invoices. | Frappe, JS |
 | **Offline POS + FBR** | Offline-first point of sale. Invoices queue without internet and sync to Pakistan's FBR Digital Invoicing when the connection returns. | ERPNext, Vue.js |
